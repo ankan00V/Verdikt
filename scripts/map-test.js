@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 const { default: YahooFinance } = require('yahoo-finance2');
 const yahooFinance = new YahooFinance({ suppressNotices: ['yahooSurvey'] });
 

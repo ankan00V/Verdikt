@@ -1,3 +1,23 @@
+# Verdikt
+
+**Created and developed by Ankan Ghosh**
+
+© 2026 Ankan Ghosh. All rights reserved.
+
+This repository is published for portfolio review, educational
+evaluation, and technical demonstration.
+
+Viewing this project does not grant permission to:
+- Claim this project or its implementation as your own.
+- Reproduce or redistribute its source code without permission.
+- Use substantial portions of the implementation in another
+  project without authorization.
+
+Original authorship and development history are documented
+through this repository's Git commit history.
+
+For permissions, contact the author.
+
 # Verdikt — AI Investment Research Agent
 
 > **Live Demo:** [verdikt-ashy.vercel.app/research](https://verdikt-ashy.vercel.app/research)  

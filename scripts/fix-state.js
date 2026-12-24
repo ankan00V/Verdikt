@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 const fs = require('fs');
 
 function replaceFile(path, replacements) {

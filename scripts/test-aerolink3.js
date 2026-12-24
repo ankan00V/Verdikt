@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 async function testAerolink(modelName) {
   console.log(`Testing model: ${modelName}...`);
   const startTime = Date.now();

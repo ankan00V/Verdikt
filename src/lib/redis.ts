@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { Redis } from "@upstash/redis";
 import type { RunnableConfig } from "@langchain/core/runnables";
 

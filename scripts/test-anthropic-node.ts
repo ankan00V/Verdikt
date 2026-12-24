@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { analyzeFundamentalsNode } from "../src/lib/agent/nodes/analyze-fundamentals";
 import { AgentStateType } from "../src/lib/agent/state";
 

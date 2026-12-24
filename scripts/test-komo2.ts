@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { resolveTickerNode } from "../src/lib/agent/nodes/resolve-ticker";
 
 async function main() {

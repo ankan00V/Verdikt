@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 require('dotenv').config();
 const { TavilySearch } = require("@langchain/tavily");
 

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 // Checks every key in GROQ_API_KEYS against both configured models.
 // Usage: node --env-file=.env.local scripts/test-keys.js
 const BASE_URL = (process.env.GROQ_BASE_URL || "https://api.groq.com/openai/v1").replace(/\/+$/, "");
